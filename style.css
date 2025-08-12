@@ -1,0 +1,640 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      background-color: #e9e9e9;
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(63, 63, 63, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 15px 50px;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .logo h1 {
+      color: rgba(231, 224, 224, 0.842);
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin: 0;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: rgba(211, 210, 210, 0.8);
+      font-weight: 400;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: white;
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Hero Section */
+    .herosection {
+      background: linear-gradient(135deg, #000000, #444343);
+      clip-path: polygon(0 0, 100% 0, 100% 80%, 50% 90%, 0 80%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px 100px;
+    }
+
+    .heroimage {
+      margin-bottom: 30px;
+    }
+
+    .heroimage img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .intro {
+      color: white;
+    }
+
+    .name {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      animation: fadeInUp 1s ease;
+    }
+
+    .skill {
+      font-size: 1.8rem;
+      font-weight: 400;
+      margin-bottom: 30px;
+      opacity: 0.9;
+      animation: fadeInUp 1s ease 0.2s both;
+    }
+
+    .dCV {
+      padding: 15px 35px;
+      font-size: 16px;
+      color: white;
+      background: transparent;
+      border: 2px solid white;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: fadeInUp 1s ease 0.4s both;
+    }
+
+    .dCV:hover {
+      background: white;
+      color: black;
+      transform: translateY(-2px);
+    }
+
+    /* About Section */
+    .abouts {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 80px;
+      padding: 100px 50px;
+      min-height: 100vh;
+    }
+
+    .skillimg {
+      position: relative;
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .skill-card {
+      background: linear-gradient(135deg, #000000, #333333);
+      color: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .skill-card h2 {
+      margin-bottom: 25px;
+      font-size: 1.8rem;
+      color: white;
+      text-align: center;
+    }
+
+    .skill-item {
+      margin-bottom: 20px;
+    }
+
+    .skill-item span {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .progress-bar {
+      background-color: rgba(255, 255, 255, 0.2);
+      height: 8px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress {
+      background: linear-gradient(to right,#667eea, #764ba2);
+      height: 100%;
+      border-radius: 10px;
+      transition: width 2s ease-in-out;
+    }
+
+    .aboutinfo {
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .abouthead {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .aboutfield {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    .aboutme {
+      font-weight: 300;
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 30px;
+      text-align: justify;
+    }
+
+    .myportfoliobtn {
+      padding: 15px 35px;
+      font-size: 16px;
+      color: #333;
+      background: transparent;
+      border: 2px solid #333;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .myportfoliobtn:hover {
+      background: #333;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    /* Services Section */
+    .whatido {
+      padding: 100px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    }
+
+    .WIDHeading {
+      font-size: 3rem;
+      margin-bottom: 60px;
+      color: #333;
+    }
+
+    .servicescards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .scards {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    .scards:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    .scards:hover .icons {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .scards:hover .icons i {
+      color: white;
+    }
+
+    .icons {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .icons i {
+      font-size: 32px;
+      color: white;
+    }
+
+    .scardheading {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .scards:hover .scardheading {
+      color: white;
+    }
+
+    .scards p {
+      font-weight: 300;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .scards:hover p {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* Portfolio Section */
+    .portfolio {
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .portHeading {
+      font-size: 3rem;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    /* Contact Section */
+    .contHeading {
+      font-size: 3rem;
+      text-align: center;
+      color: #333;
+      margin-bottom: 60px;
+      padding-top: 50px;
+    }
+
+    .Contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto 80px;
+      padding: 0 20px;
+    }
+
+    .Contactcards {
+      background: white;
+      padding: 40px 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    .Contactcards:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    .inerCcard1 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .C_icons {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .Contacticons {
+      font-size: 20px;
+      color: white;
+    }
+
+    .C_Head {
+      font-size: 1.3rem;
+      color: #333;
+    }
+
+    .Contactcards:hover .C_Head {
+      color: white;
+    }
+
+    .Contitems {
+      font-weight: 300;
+      color: #666;
+      margin-bottom: 5px;
+    }
+
+    .Contactcards:hover .Contitems {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* Contact Form */
+    .contactform {
+      max-width: 600px;
+      margin: 0 auto 80px;
+      padding: 0 20px;
+    }
+
+    .contactform form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .Contactinput {
+      padding: 15px 20px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .Contactinput:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+    }
+
+    .Message {
+      padding: 15px 20px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+      min-height: 120px;
+      resize: vertical;
+      font-family: 'Poppins', sans-serif;
+      transition: all 0.3s ease;
+    }
+
+    .Message:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+    }
+
+    .Submitbutton {
+      padding: 15px 40px;
+      font-size: 16px;
+      color: #333;
+      background: transparent;
+      border: 2px solid #333;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      align-self: center;
+    }
+
+    .Submitbutton:hover {
+      background: #333;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    /* Arrow Up Button */
+    .arrow_up {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: white;
+      border: none;
+      border-radius: 50%;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    .arrow_up:hover {
+      background: #333;
+      transform: translateY(-5px);
+    }
+
+    .arrow_up i {
+      font-size: 20px;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    .arrow_up:hover i {
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #333, #444);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .Cr {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive Design */
+    @media screen and (max-width: 768px) {
+      .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background: rgba(0, 0, 0, 0.95);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding: 20px 0;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+      }
+
+      .nav-links li a {
+        color: white;
+        display: block;
+        padding: 10px 20px;
+      }
+
+      .name {
+        font-size: 2.2rem;
+      }
+
+      .skill {
+        font-size: 1.4rem;
+      }
+
+      .abouts {
+        flex-direction: column;
+        gap: 50px;
+        padding: 80px 20px;
+      }
+
+      .abouthead {
+        font-size: 2rem;
+      }
+
+      .WIDHeading, .portHeading, .contHeading {
+        font-size: 2.2rem;
+      }
+
+      .servicescards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .Contact {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .heroimage img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      .navbar {
+        padding: 10px 15px;
+      }
+
+      .logo h1 {
+        font-size: 16px;
+      }
+
+      .name {
+        font-size: 1.8rem;
+      }
+
+      .skill {
+        font-size: 1.2rem;
+      }
+
+      .herosection {
+        padding: 100px 15px 80px;
+      }
+
+      .abouthead {
+        font-size: 1.8rem;
+      }
+
+      .WIDHeading, .portHeading, .contHeading {
+        font-size: 1.8rem;
+      }
+
+      .servicescards {
+        padding: 0 10px;
+      }
+
+      .scards {
+        padding: 30px 20px;
+      }
+
+      .heroimage img {
+        width: 180px;
+        height: 180px;
+      }
+
+      .skill-card {
+        padding: 20px;
+      }
+    }

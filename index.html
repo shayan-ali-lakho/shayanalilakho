@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shayan Ali Lakho - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="logo">
+        <h1>Shayan Ali Lakho</h1>
+      </div>
+      <button class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#services" onclick="closeMenu()">Services</a></li>
+        <li><a href="#portfolio" onclick="closeMenu()">Portfolio</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="herosection" id="home">
+      <div class="heroimage">
+        <img src="/Shayan.png" alt="Shayan Ali Lakho">
+      </div>
+      <div class="intro">
+        <h1 class="name">Hi! I'm Shayan Ali Lakho</h1>
+        <h2 class="skill">Software Developer</h2>
+        <button class="dCV" onclick="downloadCV()">DOWNLOAD CV</button>
+      </div>
+    </section>
+
+    <section class="abouts" id="about">
+      <div class="skillimg">
+        <div class="skill-card">
+          <h2>My Skills</h2>
+          
+          <div class="skill-item">
+            <span>HTML</span>
+            <div class="progress-bar">
+              <div class="progress" style="width: 90%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <span>CSS</span>
+            <div class="progress-bar">
+              <div class="progress" style="width: 85%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <span>JavaScript</span>
+            <div class="progress-bar">
+              <div class="progress" style="width: 75%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <span>Angular</span>
+            <div class="progress-bar">
+              <div class="progress" style="width: 70%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <span>SQL</span>
+            <div class="progress-bar">
+              <div class="progress" style="width: 80%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aboutinfo">
+        <h1 class="abouthead">ABOUT ME!</h1>
+        <h2 class="aboutfield">I'm Shayan, a Software Developer</h2>
+        <p class="aboutme">
+          I am a passionate software developer with expertise in modern web technologies. 
+          I enjoy creating innovative solutions and bringing ideas to life through code. 
+          With a strong foundation in HTML, CSS, JavaScript, and Angular, I strive to 
+          build user-friendly applications that make a difference. I'm always eager to 
+          learn new technologies and take on challenging projects that push my skills to the next level.
+        </p>
+        <button class="myportfoliobtn" onclick="scrollToSection('portfolio')">MY PORTFOLIO</button>
+      </div>
+    </section>
+
+    <section class="whatido" id="services">
+      <h1 class="WIDHeading">WHAT I DO</h1>
+
+      <div class="servicescards">
+        <div class="scards">
+          <div class="icons"><i class="fab fa-html5"></i></div>
+          <h1 class="scardheading">HTML Development</h1>
+          <p>Creating semantic and well-structured HTML markup that forms the foundation of modern web applications with accessibility in mind.</p>
+        </div>
+        
+        <div class="scards">
+          <div class="icons"><i class="fab fa-css3-alt"></i></div>
+          <h1 class="scardheading">CSS Styling</h1>
+          <p>Designing responsive and visually appealing user interfaces using modern CSS techniques and frameworks for optimal user experience.</p>
+        </div>
+        
+        <div class="scards">
+          <div class="icons"><i class="fab fa-js-square"></i></div>
+          <h1 class="scardheading">JavaScript Development</h1>
+          <p>Building interactive and dynamic web applications using vanilla JavaScript and modern ES6+ features for enhanced functionality.</p>
+        </div>
+        
+        <div class="scards">
+          <div class="icons"><i class="fab fa-angular"></i></div>
+          <h1 class="scardheading">Angular Framework</h1>
+          <p>Developing scalable single-page applications using Angular framework with TypeScript for robust enterprise-level solutions.</p>
+        </div>
+        
+        <div class="scards">
+          <div class="icons"><i class="fas fa-database"></i></div>
+          <h1 class="scardheading">Database Management</h1>
+          <p>Designing and managing SQL databases with optimized queries and data structures for efficient data storage and retrieval.</p>
+        </div>
+        
+        <div class="scards">
+          <div class="icons"><i class="fas fa-headset"></i></div>
+          <h1 class="scardheading">24/7 Support</h1>
+          <p>Providing continuous support and maintenance services to ensure your applications run smoothly and efficiently at all times.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <h1 class="portHeading">Portfolio</h1>
+      <p style="font-size: 1.2rem; color: #666; margin-top: 20px;">Coming Soon - Showcase of my latest projects and work</p>
+    </section>
+
+    <div class="contHeading" id="contact">Contact With Me!</div>
+    
+    <section class="Contact">
+      <div class="Contactcards">
+        <div class="inerCcard1">
+          <div class="C_icons"><i class="Contacticons fas fa-map-marker-alt"></i></div>
+          <h1 class="C_Head">Address</h1>
+        </div>
+        <div class="inerCcard2">
+          <p class="Contitems">Baldia Town</p>
+          <p class="Contitems">Karachi, Pakistan</p>
+        </div>
+      </div>
+      
+      <div class="Contactcards">
+        <div class="inerCcard1">
+          <div class="C_icons"><i class="Contacticons fas fa-envelope"></i></div>
+          <h1 class="C_Head">Email</h1>
+        </div>
+        <div class="inerCcard2">
+          <p class="Contitems">shayanlakho25@gmail.com</p>
+        </div>
+      </div>
+      
+      <div class="Contactcards">
+        <div class="inerCcard1">
+          <div class="C_icons"><i class="Contacticons fas fa-phone"></i></div>
+          <h1 class="C_Head">Phone</h1>
+        </div>
+        <div class="inerCcard2">
+          <p class="Contitems">+923301255931</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contactform">
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <input class="Contactinput" type="text" name="name" placeholder="Enter Your Name" required>
+        <input class="Contactinput" type="email" name="email" placeholder="Enter Your Email" required>
+        <input class="Contactinput" type="tel" name="phone" placeholder="Your Phone Number">
+        <input class="Contactinput" type="text" name="subject" placeholder="Your Subject" required>
+        <textarea class="Message" name="message" placeholder="Write Message" required></textarea>
+        <button type="submit" class="Submitbutton">Submit</button>
+      </form>
+    </section>
+
+    <button class="arrow_up" onclick="scrollToTop()">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </main>
+
+  <footer>
+    <div class="footersection">
+      <p class="Cr">&copy; 2024 Shayan Ali Lakho. All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById("nav-links");
+      navLinks.classList.toggle("show");
+    }
+
+    function closeMenu() {
+      const navLinks = document.getElementById("nav-links");
+      navLinks.classList.remove("show");
+    }
+
+    function scrollToTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    }
+
+    function scrollToSection(sectionId) {
+      document.getElementById(sectionId).scrollIntoView({ 
+        behavior: "smooth" 
+      });
+    }
+
+    function downloadCV() {
+      alert("CV download functionality will be implemented here!");
+    }
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      
+      const formData = new FormData(event.target);
+      const name = formData.get('name');
+      const email = formData.get('email');
+      const phone = formData.get('phone');
+      const subject = formData.get('subject');
+      const message = formData.get('message');
+
+      // Basic validation
+      if (!name || !email || !subject || !message) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      if (!isValidEmail(email)) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Here you would typically send the form data to a server
+      alert('Thank you for your message! I will get back to you soon.');
+      event.target.reset();
+    }
+
+    function isValidEmail(email) {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailRegex.test(email);
+    }
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+      const navbar = document.querySelector('.navbar');
+      const navLinks = document.getElementById('nav-links');
+      
+      if (!navbar.contains(event.target) && navLinks.classList.contains('show')) {
+        navLinks.classList.remove('show');
+      }
+    });
+
+    // Add active class to navigation links
+    window.addEventListener('scroll', function() {
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-links a');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        if (window.pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Animate progress bars when in view
+    function animateProgressBars() {
+      const progressBars = document.querySelectorAll('.progress');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const progress = entry.target;
+            const width = progress.style.width;
+            progress.style.width = '0%';
+            setTimeout(() => {
+              progress.style.width = width;
+            }, 200);
+          }
+        });
+      });
+
+      progressBars.forEach(bar => {
+        observer.observe(bar);
+      });
+    }
+
+    // Initialize animations
+    document.addEventListener('DOMContentLoaded', function() {
+      animateProgressBars();
+    });
+  </script>
